@@ -1,0 +1,21 @@
+# dependencies and build output
+node_modules/
+dist/
+build/
+
+# environment and secrets
+.env
+.env.local
+.env.*.local
+
+# original photo and video masters — the site's assets live in
+# apps/web/public/, these are the unprocessed originals and the
+# hero video, which are too large to belong in a repository
+garbage/
+
+# editor and OS noise
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

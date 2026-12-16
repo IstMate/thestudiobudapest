@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[#556b2f] text-[#f5e8c7];
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Make most sections dark olive */
+main > div {
+  background-color: #556b2f;
+}
+
+/* Hero section */
+#home {
+  background-color: #3f4f2a;
+}
+
+/* Gold buttons and accents */
+.btn-gold {
+  background-color: #d4af37;
+  color: #1c2215;
+}
+
+.btn-gold:hover {
+  background-color: #e8c96b;
+}
+
+.text-gold {
+  color: #f5e8c7;
+}
+
+/* ==================== IMPORTANT FIXES ==================== */
+
+/* Fix Leaflet map overlapping header */
+.leaflet-container {
+  z-index: 0 !important;
+}
+
+/* Ensure header stays on top */
+header {
+  z-index: 100 !important;
+}
+
+/* Make sure map controls don't go over header */
+.leaflet-control-container {
+  z-index: 10 !important;
+}
+
+/* =========================================================
+   International phone input theming (react-phone-number-input)
+   ========================================================= */
+.studio-phone {
+  display: flex;
+  align-items: center;
+  background: #1c2215;
+  border: 1px solid rgba(212, 175, 55, 0.3); /* #d4af37 @ 30% */
+  border-radius: 1rem;                        /* matches rounded-2xl */
+  padding: 1.1rem 1.5rem;                     /* ~ px-6 py-5 */
+}
+
+.studio-phone.has-error {
+  border-color: #ef4444;                      /* red-500 */
+}
+
+.studio-phone .PhoneInput {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.studio-phone .PhoneInputInput {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.studio-phone .PhoneInputInput::placeholder {
+  color: rgba(245, 232, 199, 0.4);            /* #f5e8c7 @ 40% */
+}
+
+/* The country dropdown arrow */
+.studio-phone .PhoneInputCountrySelectArrow {
+  color: #f5e8c7;
+  opacity: 0.6;
+}
+
+/* Native option list text (shown on a white menu, so keep it dark) */
+.studio-phone .PhoneInputCountrySelect option {
+  color: #1c2215;
+}
+
+.studio-phone .PhoneInputCountryIcon {
+  box-shadow: none;
+}
